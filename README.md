@@ -64,6 +64,7 @@ Sources:
 - Easy interpretation of complex information.
 
 Problem Identification & Solution:
+
 We team Tech-X saw the problem of flood and the drastic damage done by it. So, we thought the idea of making the website which detects the risk of flood in different regions of Nepal. It predicts the rainfall and shows the water level of different rivers. And by making the calculation it predicts the risk of flood and provides earlier awareness. It also has the option to get directly link with Nepal Government official site and get the Toll Free number if any extreme condition arise. It also shows the Air Quality Index to be same from air pollution. Along with this we have also kept Carbon footprint Calculator to grab the attention of people in the rising Global Warming and reduce the carbon emission.
 
 ## Our Mission
@@ -90,7 +91,28 @@ We aim to expand FloodNP AI with:
 - Air-quality monitoring.
 - Climate-awareness and carbon-footprint tools.
 
+#Future Plans to make FloodNp AI Accessible to everyone:
+Not everyone in rural Nepal has a computer or knows how to use a complicated dashboard. So,we have 
+planned three ways of accessing our platform:
+A. Mobile application
+- Android application.
+- Simple Nepali interface.
+- Location-based flood information.
+- Notifications about potential risks.
+
+  B. SMS alert system
+- Send flood-risk messages.
+- Support basic mobile phones.
+- Provide short messages in Nepali.
+- Allow people to subscribe to local alerts.
+
+  C. Community radio and voice alerts
+- Share warnings through local FM stations.
+- Provide recorded voice messages.
+- Support people who cannot read SMS messages.
+
+
 FloodNP AI is a developing project intended for environmental awareness and demonstration purposes. Predictions and risk indicators should not be treated as official disaster warnings. Always follow information and instructions from authorized disaster-management authorities.
 
-
-
+This link is supposed to open our website but unfortunately as we used localhost it's not possible. LOOKING FORWARD TO SHOW IN THE PRESENTATION:
+http://10.243.182.213:5173/
