@@ -1,4 +1,89 @@
-# `@rolldown/binding-win32-x64-msvc`
+               Pre-Hackathon: Tech-X
+                   Team: Tech-X
 
-This is the **x86_64-pc-windows-msvc** binary for `@rolldown/binding`
-hello 
+Our Team
+Built with collaboration, creativity, and a shared vision of using AI for climate change.
+
+#Members:
+1) Chitransh Jha
+2) Sanoj Chaudhary
+3) Aabhash Dulal
+4) Roshan Kumar Shah
+
+#AI Used:
+1) ChatGpt
+2) Google
+3) VS Code
+
+#Research (By: Aabhash Dulal)
+Sources:
+1) ChatGpt for images
+2) Google map for Interactive Map module
+3) Google for data collection
+4) DeepSeek
+
+#Languages used in this Website:
+1) HTML
+2) CSS
+3) JavaScript
+4) TypeScript
+
+#Key Features:
+1) Intelligent Dashboard
+- Modern and interactive dashboard.
+- Overview of flood-related information.
+- Organized visualization of important indicators.
+- Easy-to-understand analytical interface.
+
+2) Geographical Flood Monitoring
+- Interactive geographical maps.
+- Visual representation of flood-related locations.
+- Location-based monitoring and analysis.
+- Better understanding of potentially affected areas.
+
+3) Flood Risk Analysis
+- Flood-risk monitoring interface.
+- Location-based risk information.
+- Analytical representation of flood conditions.
+- Helps users understand potential environmental risks.
+
+ 4) AI-Based Flood Prediction
+- Intelligent flood-risk analysis.
+- Prediction-oriented data visualization.
+- Potential early-warning support.
+- Aims to improve disaster preparedness.
+
+ 5) Data Visualization
+- Graphical representation of flood-related information.
+- Structured data tables.
+- Historical and analytical views.
+- Easy interpretation of complex information.
+
+## Our Mission
+
+To use Artificial Intelligence and technology to improve flood awareness, strengthen disaster preparedness, and contribute towards a safer and more climate-resilient future.
+
+# Why FloodNP AI?
+
+- Awareness: Make flood-related information easier to understand.
+- Preparedness: Encourage communities to prepare for potential flood risks.
+- Technology: Use AI and data visualization to support environmental monitoring.
+- Accessibility: Present important information through a user-friendly platform.
+- Climate Resilience: Contribute to reducing the impact of climate-related disasters.
+
+### Future Improvements
+
+We aim to expand FloodNP AI with:
+
+- Real-time river and water-level monitoring.
+- More accurate AI-powered flood forecasting.
+- Live weather and rainfall integration.
+- Automated flood alerts and notifications.
+- Wider geographical coverage across Nepal.
+- Air-quality monitoring.
+- Climate-awareness and carbon-footprint tools.
+
+FloodNP AI is a developing project intended for environmental awareness and demonstration purposes. Predictions and risk indicators should not be treated as official disaster warnings. Always follow information and instructions from authorized disaster-management authorities.
+
+
+
