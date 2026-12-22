@@ -1,12 +1,27 @@
-Pre-hackathon:Tech-X
+                Pre-hackathon:Tech-X
 
-Team name : Tech-X
+.Team name : Tech-X
 
-Members:
-1) Chitransh jha
+.Members:
+1) Chitransh Jha
 2) Aabhash Dulal
 3) Roshan Kumar Shah
 4) Sanoj Chaudhary
+
+.AI USED:
+1) ChatGpt
+2) Google
+3) VS Code
+
+.Research ( By:Aabhash Dulal )
+Sources:
+1) ChatGpt for images
+2) Google for Data collection
+3) Google map for detailed interactive map module
+4) DeepSeek
+
+
+
 
 
 # FloodNP AI – Hackathon prototype
