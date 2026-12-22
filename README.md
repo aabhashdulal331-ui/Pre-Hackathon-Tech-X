@@ -1,5 +1,5 @@
-               Pre-Hackathon: Tech-X
-                   Team: Tech-X
+                              Pre-Hackathon: Tech-X
+                                  Team: Tech-X
 
 Our Team
 Built with collaboration, creativity, and a shared vision of using AI for climate change.
