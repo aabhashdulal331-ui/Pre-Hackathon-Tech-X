@@ -114,5 +114,3 @@ A. Mobile application
 
 FloodNP AI is a developing project intended for environmental awareness and demonstration purposes. Predictions and risk indicators should not be treated as official disaster warnings. Always follow information and instructions from authorized disaster-management authorities.
 
-This link is supposed to open our website but unfortunately as we used localhost it's not possible. LOOKING FORWARD TO SHOW IN THE PRESENTATION:
-http://10.243.182.213:5173/
