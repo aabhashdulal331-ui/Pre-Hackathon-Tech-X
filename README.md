@@ -1,3 +1,14 @@
+Pre-hackathon:Tech-X
+
+Team name : Tech-X
+
+Members:
+1) Chitransh jha
+2) Aabhash Dulal
+3) Roshan Kumar Shah
+4) Sanoj Chaudhary
+
+
 # FloodNP AI – Hackathon prototype
 
 ## What is included
