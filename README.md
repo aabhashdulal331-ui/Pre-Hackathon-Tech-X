@@ -27,7 +27,7 @@
 4) TYPESCRIPT
 
 #Problem & Solution:
-We team Tech-X identified the problem of Flood, Air pollution and Carbon Emission highly raising in Nepal and thought of creating a Website to minimize and reduce these probelms.We came up with the idea of 
+We team Tech-X identified the problem of Flood, Air pollution and Carbon Emission highly raising in Nepal and thought of creating a Website to minimize and reduce these probelms. We came up with the idea of creating the website which contains weather forecasting and predicts the rain. It also contains water level measuring tool of different rivers and during the rain it shows the water level and rise in it which helps to predict the chances of flood. 
 
 
 
