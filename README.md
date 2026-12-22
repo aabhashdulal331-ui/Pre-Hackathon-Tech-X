@@ -63,6 +63,9 @@ Sources:
 - Historical and analytical views.
 - Easy interpretation of complex information.
 
+Problem Identification & Solution:
+We team Tech-X saw the problem of flood and the drastic damage done by it. So, we thought the idea of making the website which detects the risk of flood in different regions of Nepal. It predicts the rainfall and shows the water level of different rivers. And by making the calculation it predicts the risk of flood and provides earlier awareness. It also has the option to get directly link with Nepal Government official site and get the Toll Free number if any extreme condition arise. It also shows the Air Quality Index to be same from air pollution. Along with this we have also kept Carbon footprint Calculator to grab the attention of people in the rising Global Warming and reduce the carbon emission.
+
 ## Our Mission
 
 To use Artificial Intelligence and technology to improve flood awareness, strengthen disaster preparedness, and contribute towards a safer and more climate-resilient future.
