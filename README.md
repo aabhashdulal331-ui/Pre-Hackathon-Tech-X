@@ -10,10 +10,14 @@ Built with collaboration, creativity, and a shared vision of using AI for climat
 3) Aabhash Dulal
 4) Roshan Kumar Shah
 
+Responsibilities:
+1) Team Leader : Chitransh Jha
+2) Researcher: Aabhash Dulal
+3) Coder: Sanoj Chaudhary & Roshan Kumar Shah
+
 #AI Used:
 1) ChatGpt
 2) Google
-3) VS Code
 
 #Research (By: Aabhash Dulal)
 Sources:
